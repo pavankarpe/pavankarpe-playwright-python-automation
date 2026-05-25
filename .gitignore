@@ -1,0 +1,8 @@
+__pycache__/
+reports/
+screenshots/
+.env
+.idea/
+.vscode/
+*.pyc
+test-results/
